@@ -13,7 +13,4 @@ _**Published in 2014:**_
 [http://www.codeproject.com/Tips/807845/Streamline-Log-Shipping-Failovers](http://www.codeproject.com/Tips/807845/Streamline-Log-Shipping-Failovers)
 
 _**Published in 2013:**_
-
 [http://www.sqlservercentral.com/articles/Log+Shipping/104391](http://www.sqlservercentral.com/articles/Log+Shipping/104391)
-
-NOTE: Click the DOWNLOADS tab above to sign up for notifications of new code releases.
