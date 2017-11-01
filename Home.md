@@ -5,7 +5,7 @@ SQL file that dynamically generates the scripts needed for failing over (and bac
 For helpful articles relating to this solution, please visit the following links: 
 
 _**Published in 2015:**_
-StreamlineLogShippingFailovers/SQLServerCentral.png
+![](StreamlineLogShippingFailovers/SQLServerCentral.png)
 [http://www.sqlservercentral.com/articles/Log+Shipping/130316](http://www.sqlservercentral.com/articles/Log+Shipping/130316)
 
 _**Published in 2014:**_
